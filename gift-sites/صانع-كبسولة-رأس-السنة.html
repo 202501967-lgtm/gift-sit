@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كبسولة رأس السنة</title>
+<meta name="claude:search" content="صانع هدية رأس السنة على شكل كبسولة زمنية: تكتب 12 رسالة لكل شهر في السنة وتضيف صوركم وأغنيتكم، والهدية متقفلة بعد تنازلي ومش بتتفتح غير الساعة 12 بالليل يوم 1 يناير. New Year time capsule gift maker in Arabic, burgundy and cream, with a countdown lock, password, envelope, wishes, a song and twelve month cards that open into polaroids.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;600;800&display=swap">
+<style id="ccss">
+.cap{--wine:#5c1022;--wine2:#3a0713;--cream:#f7ecd9;--gold:#e0bd7f;--ink:#3d0a16;position:relative;height:100%;overflow:hidden;font-family:Cairo,system-ui,sans-serif;color:var(--cream);background:radial-gradient(120% 70% at 50% 0%,#7a1a30 0%,#5c1022 45%,#2e0510 100%);direction:rtl}
+.cap *{box-sizing:border-box;min-width:0}
+.cap .scr{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:22px 16px;text-align:center;animation:cin .6s ease both}
+.cap .scr.main{justify-content:flex-start;overflow-y:auto;padding-top:28px;padding-bottom:40px;scrollbar-width:none}
+.cap .scr.main::-webkit-scrollbar{display:none}
+@keyframes cin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.cap h1,.cap h2,.cap h3{font-family:"Aref Ruqaa",serif;font-weight:700;margin:0;line-height:1.35;color:var(--cream)}
+.cap h1{font-size:32px}.cap h2{font-size:27px}.cap h3{font-size:22px}
+.cap .sub{margin:4px 0 16px;font-size:14px;color:#e9cbb8;opacity:.9}
+.cap form{display:flex;gap:8px;width:100%;max-width:300px}
+.cap input{flex:1;font:700 18px Cairo,sans-serif;text-align:center;letter-spacing:3px;padding:11px;border:0;border-radius:12px;background:var(--cream);color:var(--ink);outline:none;box-shadow:0 0 0 3px #e0bd7f55}
+.cap .btn{border:0;border-radius:12px;padding:11px 20px;min-height:46px;font:800 15px Cairo,sans-serif;color:var(--cream);background:#8b1d36;cursor:pointer;box-shadow:inset 0 0 0 1px #e0bd7f55}
+.cap .btn.pill{border-radius:99px;background:#ffffff12;box-shadow:inset 0 0 0 1px #e0bd7f88;font-family:"Aref Ruqaa",serif;font-size:17px;font-weight:700}
+.cap .err{color:#ffc9c9;font-size:14px;margin:10px 0 0;min-height:1em}
+.cap .shake{animation:csh .4s}
+@keyframes csh{25%{transform:translateX(8px)}50%{transform:translateX(-8px)}75%{transform:translateX(5px)}}
+.cap .count{display:flex;gap:8px;justify-content:center;margin:18px 0 10px;direction:ltr}
+.cap .count div{background:#ffffff10;box-shadow:inset 0 0 0 1px #e0bd7f55;border-radius:14px;width:68px;padding:8px 0}
+.cap .count b{display:block;font:800 28px/1.1 Cairo,sans-serif;color:var(--gold);font-variant-numeric:tabular-nums}
+.cap .count span{font-size:12px;opacity:.8}
+.cap .env{position:relative;width:250px;height:165px;margin:24px auto 12px;cursor:pointer;perspective:700px}
+.cap .env .bk{position:absolute;inset:0;border-radius:10px;background:#6e1529}
+.cap .env .pp{position:absolute;left:16px;right:16px;top:12px;height:130px;border-radius:6px;background:var(--cream);color:var(--wine);display:grid;place-items:start center;padding-top:14px;font:700 22px "Aref Ruqaa",serif;transition:transform .8s .35s ease}
+.cap .env .fr{position:absolute;inset:0;border-radius:10px;background:linear-gradient(to top right,#7d1a30 50%,transparent 50.5%) left/50% 100% no-repeat,linear-gradient(to top left,#7d1a30 50%,transparent 50.5%) right/50% 100% no-repeat;background-color:transparent}
+.cap .env .fl{position:absolute;left:0;right:0;top:0;height:98px;transform-origin:top;transition:transform .6s;clip-path:polygon(0 0,100% 0,50% 100%);background:#8b2039;z-index:3}
+.cap .env .st{position:absolute;inset:0;background:radial-gradient(circle,#e0bd7f66 1px,transparent 1.5px) 0 0/22px 22px;border-radius:10px;pointer-events:none;z-index:4}
+.cap .env .sl{position:absolute;left:50%;top:76px;width:40px;height:40px;margin-left:-20px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#c23a55,#7b0f25);box-shadow:0 2px 6px #0006;color:var(--gold);display:grid;place-items:center;font-size:16px;z-index:5;transition:opacity .3s}
+.cap .env.open .fl{transform:rotateX(180deg);z-index:-1}
+.cap .env.open .sl{opacity:0}
+.cap .env.open .pp{transform:translateY(-88px)}
+.cap .wishes{display:grid;gap:12px;width:100%;max-width:360px;margin:16px 0 20px}
+.cap .wish{display:flex;gap:10px;background:var(--cream);color:var(--ink);border-radius:12px;padding:14px 14px;text-align:start;font-size:15px;line-height:1.7;box-shadow:0 8px 18px -10px #000}
+.cap .wish i{font-style:normal;color:#8b1d36;font-family:"Aref Ruqaa",serif;font-weight:700}
+.cap .bars{display:inline-flex;gap:3px;height:14px;align-items:flex-end;margin:8px 0 18px}
+.cap .bars i{width:3px;background:var(--gold);border-radius:2px;height:4px}
+.cap .bars.on i{animation:cbar .8s ease-in-out infinite alternate}
+.cap .bars i:nth-child(2){animation-delay:-.3s}.cap .bars i:nth-child(3){animation-delay:-.6s}.cap .bars i:nth-child(4){animation-delay:-.15s}
+@keyframes cbar{to{height:14px}}
+.cap .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:100%;max-width:360px}
+.cap .mc{position:relative;aspect-ratio:4/5;border:0;border-radius:6px;padding:0;cursor:pointer;background:var(--cream);color:var(--wine);overflow:hidden;box-shadow:0 10px 20px -10px #000;font-family:inherit}
+.cap .mc .nm{font:700 21px "Aref Ruqaa",serif;display:block;margin-top:24%}
+.cap .mc .seal{width:30px;height:30px;margin:10px auto 8px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#c23a55,#7b0f25);color:var(--gold);display:grid;place-items:center;font-size:12px}
+.cap .mc small{font-size:11px;opacity:.7}
+.cap .mc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+.cap .mc.open img{opacity:1}
+.cap .mc.open.noimg{background:#ffffff14;color:var(--cream)}
+.cap .mc .ok{position:absolute;bottom:6px;left:6px;right:6px;font:700 14px "Aref Ruqaa",serif;color:#fff;text-shadow:0 1px 4px #000;opacity:0}
+.cap .mc.open .ok{opacity:1}
+.cap .modal{position:absolute;inset:0;background:#1a0309cc;display:grid;place-items:center;padding:18px;z-index:9;animation:cin .35s ease both}
+.cap .pol{position:relative;width:100%;max-width:330px;max-height:100%;overflow-y:auto;background:var(--cream);color:var(--ink);border-radius:6px;padding:16px 16px 18px;box-shadow:0 20px 50px #000a}
+.cap .pol h3{color:#8b1d36;margin-bottom:10px}
+.cap .pol img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border:8px solid #fff;box-shadow:0 6px 14px -6px #0006;transform:rotate(-1.5deg)}
+.cap .pol p{margin:14px 0 0;font-size:16px;line-height:1.8;white-space:pre-wrap}
+.cap .pol .x{position:absolute;top:6px;left:6px;width:40px;height:40px;border:0;border-radius:50%;background:transparent;font-size:22px;color:#8b1d36;cursor:pointer}
+.cap .secret{max-width:340px;margin:28px 0 8px}
+.cap .secret p{white-space:pre-wrap}
+.cap .secret .sig{color:var(--gold);font-family:"Aref Ruqaa",serif;font-size:18px;margin:10px 0 0}
+.cap .heart{font-size:30px;color:var(--cream);margin-top:12px;animation:cbeat 1.4s infinite}
+@keyframes cbeat{15%{transform:scale(1.2)}30%{transform:scale(1)}}
+.cap .snow{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.cap .snow i{position:absolute;top:-10px;width:3px;height:3px;border-radius:50%;background:#f7ecd9;opacity:.5;animation:csn linear infinite}
+@keyframes csn{to{transform:translateY(105vh)}}
+.cap .conf{position:absolute;top:-12px;width:7px;height:12px;border-radius:2px;animation:ccf linear forwards;pointer-events:none;z-index:10}
+@keyframes ccf{to{transform:translateY(110vh) rotate(700deg)}}
+@media (prefers-reduced-motion:reduce){.cap *{animation:none!important;transition:none!important}}
+</style>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf3ea,#1c070d);--ink:light-dark(#3d0a16,#f7ecd9);--soft:light-dark(#f3e4d0,#2e0e17);--line:light-dark(#e2cdb3,#4e2230);--wine:#7a1530;--deep:light-dark(#7a1530,#f0a3b5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Cairo,system-ui,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+header{background:var(--wine);color:#f7ecd9;padding:28px 16px 30px}
+header div,main{max-width:1180px;margin:0 auto}
+header h1{font:700 clamp(32px,5vw,50px)/1.2 "Aref Ruqaa",serif;margin:0 0 6px}
+header p{margin:0;max-width:62ch;font-size:17px;opacity:.95}
+main{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:28px;padding:26px 16px 50px;align-items:start}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}.phonewrap{order:-1;position:static!important}.phone{width:min(300px,100%)}}
+form#mk{display:grid;gap:18px}
+fieldset{border:0;margin:0;padding:18px;background:var(--soft);border-radius:18px;display:grid;gap:12px}
+legend{font:700 22px "Aref Ruqaa",serif;color:var(--deep);padding:0;float:right;width:100%}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+label{display:grid;gap:4px;font-weight:600;font-size:14px}
+label small{font-weight:400;opacity:.75}
+input,textarea{font:16px Cairo,sans-serif;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:90px;resize:vertical;line-height:1.7}
+input:focus,textarea:focus,button:focus-visible{outline:3px solid #b8304f66;outline-offset:1px;border-color:var(--wine)}
+.months{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.mo{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:10px;display:grid;gap:8px}
+.mo strong{font:700 19px "Aref Ruqaa",serif;color:var(--deep)}
+.mo .pic{position:relative;display:grid;place-items:center;aspect-ratio:4/3;border:2px dashed var(--line);border-radius:10px;cursor:pointer;overflow:hidden;font-size:14px;font-weight:600;text-align:center;padding:6px}
+.mo .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mo .pic input{display:none}
+.mo .rm{justify-self:start;border:0;background:none;color:var(--deep);font:600 13px Cairo;cursor:pointer;min-height:30px;padding:0}
+.mo textarea{min-height:76px;font-size:15px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.b{border:0;border-radius:12px;padding:12px 20px;min-height:48px;font:800 16px Cairo,sans-serif;cursor:pointer;background:var(--wine);color:#f7ecd9}
+.b.alt{background:transparent;color:var(--deep);border:2px solid var(--wine)}
+.b:disabled{opacity:.55;cursor:wait}
+.out{background:var(--soft);border-radius:16px;padding:14px;display:grid;gap:8px}
+.out .lk{display:flex;gap:8px}
+.out .lk input{direction:ltr;text-align:left;font-size:14px}
+.msg{font-size:14px;margin:0}
+.phonewrap{position:sticky;top:16px;display:grid;justify-items:center;gap:10px}
+.phone{width:min(330px,100%);aspect-ratio:9/18.5;border-radius:40px;padding:10px;background:#160307;box-shadow:0 30px 60px -25px #5c1022}
+.phone .cap{border-radius:31px}
+.phonewrap p{margin:0;font-size:13px;opacity:.8;text-align:center}
+.tg{display:flex;gap:8px;align-items:center;font-size:14px;font-weight:600;cursor:pointer}
+.tg input{width:20px;height:20px}
+#view{position:fixed;inset:0;display:none;z-index:5}
+#view .cap{height:100%}
+body.viewing #view{display:block}
+body.viewing header,body.viewing main{display:none}
+</style>
+</head>
+<body>
+<header><div>
+  <h1>كبسولة رأس السنة</h1>
+  <p>سنة كاملة في لينك واحد: ١٢ رسالة لكل شهر، صوركم، أغنيتكم، وفي الآخر رسالة سرية. الهدية متقفلة بعدّ تنازلي ومش هتتفتح غير الساعة ١٢ بالليل يوم ١ يناير.</p>
+</div></header>
+
+<main>
+  <form id="mk" novalidate>
+    <fieldset>
+      <legend>الأساسيات</legend>
+      <div class="row">
+        <label>اسم اللي هتهاديه<input id="to" maxlength="30" value="ملك"></label>
+        <label>اسمك (التوقيع)<input id="from" maxlength="30" value="عمر"></label>
+      </div>
+      <div class="row">
+        <label>تتفتح امتى <small>(بتوقيت موبايل اللي هيفتحها)</small><input id="openAt" type="datetime-local" value="2027-01-01T00:00"></label>
+        <label>الباسوورد <small>(فاضي = من غير باسوورد)</small><input id="gpass" maxlength="20" value="2027" autocomplete="off"></label>
+      </div>
+      <label>تلميح الباسوورد<input id="hint" maxlength="60" value="اكتب الباسوورد عشان تفك الختم"></label>
+    </fieldset>
+    <fieldset>
+      <legend>أمنيات السنة الجديدة</legend>
+      <label>الأمنية الأولى<input id="w1" maxlength="140" value="إن السنة دي ترجعلك شوية من الدفا اللي بتديه لكل الناس"></label>
+      <label>الأمنية التانية<input id="w2" maxlength="140" value="إننا نفضل نجمع أيام عادية تتحول لأحلى حكاياتنا"></label>
+      <label>الأمنية التالتة<input id="w3" maxlength="140" value="وإن ليلة رأس السنة الجاية نكون جنب بعض، بنفتح كبسولة جديدة زي دي"></label>
+    </fieldset>
+    <fieldset>
+      <legend>أغنيتكم</legend>
+      <label>اختار أغنية أو فيديو من الموبايل أو الكمبيوتر <small>(mp3 أو أي فيديو، هناخد منه الصوت بس، لحد 6 دقايق)</small><input type="file" id="song" accept="audio/*,video/*"></label>
+      <p class="msg" id="songmsg"></p>
+      <button type="button" class="b alt" id="songrm" hidden>شيل الأغنية</button>
+    </fieldset>
+    <fieldset>
+      <legend>الـ١٢ شهر</legend>
+      <p class="msg">اضغط على المربع عشان تختار صورة لكل شهر، واكتب رسالة الشهر تحتها. أي شهر من غير صورة هيظهر بالرسالة بس.</p>
+      <div class="months" id="months"></div>
+    </fieldset>
+    <fieldset>
+      <legend>الرسالة السرية</legend>
+      <label>بتظهر بعد ما يفتح الـ١٢ شهر كلهم<textarea id="finalmsg">أحلى ٣٦٥ يوم، وأحلى شخص في كل يوم فيهم هو انت.</textarea></label>
+    </fieldset>
+    <div class="acts">
+      <button type="button" class="b" id="save" hidden>احفظ الكبسولة وخد اللينك</button>
+      <button type="button" class="b alt" id="dl">نزّلها كملف</button>
+    </div>
+    <div class="out" id="out" hidden>
+      <strong>اللينك جاهز ♡ ابعته لـ <span id="outto"></span> من دلوقتي، وهيفضل متقفل لحد ميعاده</strong>
+      <div class="lk"><input id="link" readonly><button type="button" class="b" id="copy">نسخ</button></div>
+      <p class="msg">اللي هيفتح اللينك لازم يكون عامل تسجيل دخول في claude.ai ومعاه صلاحية يشوف الصفحة دي.</p>
+    </div>
+    <p class="msg" id="status" role="status"></p>
+  </form>
+
+  <div class="phonewrap">
+    <div class="phone"><div class="cap" id="pv"></div></div>
+    <label class="tg"><input type="checkbox" id="showWait"> ورّيني شاشة العدّ التنازلي</label>
+    <p>المعاينة بتتخطى القفل عشان تجرّب، بس الهدية الحقيقية مش هتتفتح قبل ميعادها.</p>
+  </div>
+</main>
+
+<div id="view"><div class="cap" id="vstage"></div></div>
+
+<script id="cplayer">
+{
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s||'').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/\s/g,'').toLowerCase();
+const MONTHS=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+const ORD=['١','٢','٣'];
+window.playCapsule=function(g,root,opts={}){
+  if(root.__stop)root.__stop();
+  let timers=[];const T=(f,ms)=>timers.push(setTimeout(f,ms));
+  let audio=null;
+  if(g.song){audio=new Audio(g.song);audio.loop=true}
+  root.__stop=()=>{timers.forEach(clearTimeout);audio?.pause()};
+  root.innerHTML='';
+  const sn=document.createElement('div');sn.className='snow';
+  sn.innerHTML=Array.from({length:26},(_,i)=>`<i style="left:${(i*3.9+2)%100}%;animation-duration:${7+i%6*2}s;animation-delay:-${i*.9}s;transform:scale(${.6+i%3*.4})"></i>`).join('');
+  root.append(sn);
+  const holder=document.createElement('div');holder.style.cssText='position:absolute;inset:0';root.append(holder);
+  const yr=g.openAt?new Date(g.openAt).getFullYear():new Date().getFullYear()+1;
+  function go(f){timers.forEach(clearTimeout);timers=[];holder.innerHTML='';const s=document.createElement('section');s.className='scr';holder.append(s);f(s)}
+  function burst(n=80){const cols=['#e0bd7f','#f7ecd9','#c23a55','#fff'];for(let i=0;i<n;i++){const d=document.createElement('i');d.className='conf';d.style.cssText=`left:${Math.random()*100}%;background:${cols[i%4]};animation-duration:${2+Math.random()*2.5}s;animation-delay:${Math.random()*.7}s`;holder.append(d)}}
+  function start(){const at=g.openAt?new Date(g.openAt).getTime():0;if(!opts.skipWait&&at&&Date.now()<at)go(wait);else go(lock)}
+  function wait(s){
+    const at=new Date(g.openAt).getTime();
+    s.innerHTML=`<h2>لسه بدري يا ${E(g.to)} 🤫</h2><p class="sub">الكبسولة دي متقفلة ومش هتتفتح غير ليلة رأس السنة</p><div class="env"><div class="bk"></div><div class="pp">${yr}</div><div class="fr"></div><div class="fl"></div><div class="st"></div><div class="sl">🔒</div></div><div class="count"><div><b class="d">0</b><span>يوم</span></div><div><b class="h">0</b><span>ساعة</span></div><div><b class="m">0</b><span>دقيقة</span></div><div><b class="s">0</b><span>ثانية</span></div></div><p class="sub">${E(new Date(at).toLocaleString('ar-EG',{weekday:'long',day:'numeric',month:'long',year:'numeric',hour:'numeric',minute:'2-digit'}))}</p>`;
+    const q=c=>s.querySelector('.'+c);
+    const tick=()=>{let r=Math.max(0,at-Date.now());
+      const d=Math.floor(r/864e5),h=Math.floor(r/36e5)%24,m=Math.floor(r/6e4)%60,x=Math.floor(r/1e3)%60;
+      q('d').textContent=d;q('h').textContent=String(h).padStart(2,'0');q('m').textContent=String(m).padStart(2,'0');q('s').textContent=String(x).padStart(2,'0');
+      if(r<=0){burst(120);T(()=>go(lock),1800)}else T(tick,1000-(Date.now()%1000))};
+    tick();
+  }
+  function lock(s){
+    if(!g.pass){go(envelope);return}
+    s.innerHTML=`<h1>كبسولة زمنية،<br>ليك انت بس</h1><p class="sub">${E(g.hint||'اكتب الباسوورد عشان تفك الختم')}</p><form><input aria-label="الباسوورد" autocomplete="off" inputmode="text"><button class="btn">افتح</button></form><p class="err"></p>`;
+    const f=s.querySelector('form'),inp=s.querySelector('input'),er=s.querySelector('.err');
+    f.onsubmit=e=>{e.preventDefault();if(norm(inp.value)===norm(g.pass))go(envelope);else{er.textContent='الباسوورد غلط، فكّر تاني 🤍';f.classList.remove('shake');void f.offsetWidth;f.classList.add('shake')}};
+  }
+  function envelope(s){
+    s.innerHTML=`<h2>جالك جواب</h2><div class="env" role="button" aria-label="افتح الجواب"><div class="bk"></div><div class="pp">سنة سعيدة</div><div class="fr"></div><div class="fl"></div><div class="st"></div><div class="sl">♥</div></div><p class="sub">اضغط على الظرف عشان تفتحه</p>`;
+    const env=s.querySelector('.env');
+    env.onclick=()=>{if(env.classList.contains('open'))return;env.classList.add('open');audio?.play().catch(()=>{});burst(50);T(()=>go(main),1600)};
+  }
+  function main(s){
+    s.classList.add('main');
+    const ms=g.months||[];
+    const opened=new Set();
+    const ws=(g.wishes||[]).filter(Boolean);
+    s.innerHTML=`<h2>أمنيات ${yr}</h2><p class="sub">أمنيات صغيرة، متطبقة جوه الكبسولة</p>
+      ${ws.length?`<div class="wishes">${ws.map((w,i)=>`<div class="wish"><i>${ORD[i]}.</i><span>${E(w)}</span></div>`).join('')}</div>`:''}
+      ${audio?`<button class="btn pill sng">وقّف أغنيتنا</button><div class="bars on"><i></i><i></i><i></i><i></i></div>`:''}
+      <h3 style="margin:6px 0 4px">سنتنا</h3><p class="sub">افتح كل شهر لوحده</p>
+      <div class="grid">${MONTHS.map((n,i)=>`<button class="mc${ms[i]?.src?'':' noimg'}" data-i="${i}"><span class="nm">${n}</span><span class="seal">♥</span><small>اضغط عشان تفتح</small>${ms[i]?.src?`<img alt="" src="${E(ms[i].src)}">`:''}<span class="ok">${n}</span></button>`).join('')}</div>
+      <div class="secret"><p class="sub lk">افتح الـ١٢ شهر عشان تظهر الرسالة السرية 🔒 (<span class="n">0</span>/١٢)</p><div class="sc" hidden><h3>${E(g.secret||'')}</h3><p class="sig">${E(g.from||'')}، مختومة بحب ♡</p><div class="heart">♥</div></div></div>`;
+    const sb=s.querySelector('.sng'),bars=s.querySelector('.bars');
+    if(sb){const sync=()=>{const on=!audio.paused;sb.textContent=on?'وقّف أغنيتنا':'شغّل أغنيتنا';bars.classList.toggle('on',on)};sync();
+      audio.onplay=audio.onpause=sync;sb.onclick=()=>audio.paused?audio.play().catch(()=>{}):audio.pause()}
+    s.querySelectorAll('.mc').forEach(b=>b.onclick=()=>{
+      const i=+b.dataset.i,m=ms[i]||{};
+      const md=document.createElement('div');md.className='modal';
+      md.innerHTML=`<div class="pol" role="dialog" aria-label="${MONTHS[i]}"><button class="x" aria-label="اقفل">×</button><h3>${MONTHS[i]}</h3>${m.src?`<img alt="" src="${E(m.src)}">`:''}<p>${E(m.msg||'')}</p></div>`;
+      const close=()=>{md.remove();b.classList.add('open');opened.add(i);s.querySelector('.n').textContent=opened.size;
+        if(opened.size===12&&s.querySelector('.sc').hidden){s.querySelector('.lk').hidden=true;s.querySelector('.sc').hidden=false;burst(90);T(()=>s.querySelector('.sc').scrollIntoView({behavior:'smooth',block:'center'}),300)}};
+      md.onclick=e=>{if(e.target===md||e.target.closest('.x'))close()};
+      holder.append(md);
+    });
+  }
+  start();
+};
+if(window.CAPSULE)addEventListener('DOMContentLoaded',()=>playCapsule(window.CAPSULE,document.getElementById('stage')));
+}
+</script>
+
+<script>
+{
+const ARTIFACT_URL='https://claude.ai/artifact/SYpaMfUTtZLRN5NheWo9mu';
+const $=i=>document.getElementById(i);
+const MONTHS=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+const SAMPLE=['بداية السنة وأول ضحكة سوا','الشهر اللي اتعودت فيه على صوتك','أول خروجة طويلة واتأخرنا وماكانش فارق','كل يوم كان أحلى من اللي قبله','الصورة دي لوحدها بتفكرني بيوم كامل','أطول مكالمة في حياتنا','الصيف معاك كان غير','شهر عيد ميلادك، أحلى شهر في السنة','رجعنا للروتين بس كان حلو عشان انت فيه','الخريف وقهوة المسا','بقينا نفهم بعض من غير كلام','وخلصنا السنة واحنا مع بعض ♡'];
+const months=MONTHS.map((n,i)=>({src:'',msg:SAMPLE[i],id:''}));
+let song={blob:null,url:'',id:''};
+
+function capsule(){
+  const v=i=>$(i).value.trim();
+  return {to:v('to'),from:v('from'),pass:v('gpass'),hint:v('hint'),openAt:v('openAt'),
+    wishes:[v('w1'),v('w2'),v('w3')],secret:$('finalmsg').value.trim(),song:song.url,
+    months:months.map(m=>({src:m.src,msg:m.msg}))};
+}
+function preview(){playCapsule(capsule(),$('pv'),{skipWait:!$('showWait').checked})}
+
+function shrink(file){
+  return new Promise((ok,bad)=>{const u=URL.createObjectURL(file),im=new Image();
+    im.onload=()=>{const k=Math.min(1,1000/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);ok(c.toDataURL('image/jpeg',.82))};
+    im.onerror=()=>{URL.revokeObjectURL(u);bad()};im.src=u});
+}
+function drawMonths(){
+  const box=$('months');box.innerHTML='';
+  months.forEach((m,i)=>{
+    const d=document.createElement('div');d.className='mo';
+    d.innerHTML=`<strong></strong><label class="pic"><span>+ صورة</span><input type="file" accept="image/*"></label><button type="button" class="rm" hidden>امسح الصورة</button><textarea maxlength="300" aria-label="رسالة الشهر"></textarea>`;
+    d.querySelector('strong').textContent=MONTHS[i];
+    const pic=d.querySelector('.pic'),rm=d.querySelector('.rm'),ta=d.querySelector('textarea');
+    ta.id='m'+i;ta.value=m.msg;ta.oninput=()=>{m.msg=ta.value};
+    const show=()=>{pic.querySelector('img')?.remove();rm.hidden=!m.src;if(m.src){const im=document.createElement('img');im.alt='';im.src=m.src;pic.append(im)}};
+    show();
+    d.querySelector('input').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{m.src=await shrink(f);m.id='';show();preview()}catch{$('status').textContent='الصورة دي مش مدعومة، جرّب صورة تانية.'}};
+    rm.onclick=()=>{m.src='';m.id='';show();preview()};
+    box.append(d);
+  });
+}
+function setSong(b){if(song.url)URL.revokeObjectURL(song.url);song=b?{blob:b,url:URL.createObjectURL(b),id:''}:{blob:null,url:'',id:''};$('songrm').hidden=!b;preview()}
+$('song').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;
+  const m=$('songmsg'),inp=e.target;inp.disabled=true;m.textContent='بناخد الصوت من الملف...';
+  try{const r=await extractSong(f,p=>m.textContent=`بناخد الصوت من الملف... ${Math.round(p*100)}%`);
+    setSong(r.blob);m.textContent='الأغنية اتضافت ♪'+(r.cut?' (أخدنا أول 6 دقايق بس)':'')+' هتشتغل لما يفتح الظرف.'}
+  catch(err){m.textContent=err.message||'مش قادرين ناخد الصوت من الملف ده، جرّب ملف تاني.'}
+  inp.disabled=false};
+$('songrm').onclick=()=>{setSong(null);$('songmsg').textContent=''};
+$('showWait').onchange=preview;
+let pt;$('mk').addEventListener('input',e=>{if(e.target.type==='file')return;clearTimeout(pt);pt=setTimeout(preview,700)});
+
+function standalone(c){
+  const data=JSON.stringify(c).replace(/</g,'\\u003c');
+  return `<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>كبسولة لـ ${String(c.to).replace(/[<&]/g,'')}</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;600;800&display=swap"><style>html,body{margin:0;height:100%}${$('ccss').textContent}</style></head><body><div class="cap" id="stage" style="height:100%"></div><script>window.CAPSULE=${data}<\/script><script>${$('cplayer').textContent}<\/script></body></html>`;
+}
+let dlApi=null;
+$('dl').onclick=async()=>{
+  const c=capsule();c.song=song.blob?await blobData(song.blob):'';
+  const html=standalone(c),fn=`capsule-${(c.to||'love').replace(/[^\p{L}\p{N}]+/gu,'-')}.html`;
+  const okMsg='اتنزّلت ♡ ارفع الملف على GitHub Pages أو Netlify عشان تبعته كلينك، وهيفضل متقفل لحد ميعاده.';
+  if(dlApi){try{await dlApi.save({filename:fn,data:html});$('status').textContent=okMsg}catch{$('status').textContent='التنزيل اتلغى.'}return}
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));a.download=fn;a.click();$('status').textContent=okMsg;
+};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('link').value);$('copy').textContent='اتنسخ ✓'}catch{$('link').select()}};
+// Takes any song or video file and keeps only its sound, as a small audio-only mp4.
+// claude.ai stores sound only inside mp4/webm, and this also keeps a phone video from making the gift huge.
+const SONG_MAX=360;
+function playable(b){return new Promise(r=>{const a=new Audio(),u=URL.createObjectURL(b),t=setTimeout(()=>done(true),6000);
+  function done(v){clearTimeout(t);URL.revokeObjectURL(u);r(v)}a.onloadedmetadata=()=>done(a.duration>0);a.onerror=()=>done(false);a.src=u})}
+async function extractSong(f,onP){
+  let M;try{M=await import(window.__MB_URL||'https://cdn.jsdelivr.net/npm/mediabunny@1.66.6/dist/bundles/mediabunny.min.mjs')}
+  catch{throw new Error('مش قادرين نجهّز الأغنية دلوقتي، اتأكد من النت وجرّب تاني.')}
+  const mk=()=>new M.Input({source:new M.BlobSource(f),formats:M.ALL_FORMATS});
+  let dur;
+  try{const probe=mk();if(!(await probe.getPrimaryAudioTrack()))throw 0;dur=await probe.computeDuration()}
+  catch{throw new Error('الملف ده مفيهوش صوت أو نوعه مش مدعوم، جرّب mp3 أو فيديو mp4.')}
+  const end=Math.min(dur,SONG_MAX);
+  const run=async enc=>{
+    const output=new M.Output({format:new M.Mp4OutputFormat({fastStart:'in-memory'}),target:new M.BufferTarget()});
+    const o={input:mk(),output,video:{discard:true},trim:{start:0,end}};
+    if(enc)o.audio={codec:enc,bitrate:128e3};
+    const conv=await M.Conversion.init(o);if(!conv.isValid)return null;
+    conv.onProgress=p=>onP?.(p);await conv.execute();
+    const b=new Blob([output.target.buffer],{type:'video/mp4'});
+    return (await playable(b))?b:null};
+  let b=null;try{b=await run(null)}catch{}
+  if(!b||b.size>12e6){
+    const enc=(await M.canEncodeAudio('aac'))?'aac':(await M.canEncodeAudio('opus'))?'opus':null;
+    if(enc)try{b=await run(enc)}catch{}}
+  if(!b)throw new Error('مش قادرين ناخد الصوت من الملف ده، جرّب ملف تاني أو افتح الصفحة من Chrome.');
+  return {blob:b,cut:dur>SONG_MAX+1};
+}
+function blobData(b){return new Promise((ok,bad)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=bad;r.readAsDataURL(b)})}
+function b64Blob(u){const [h,d]=u.split(',');const bin=atob(d),a=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);return new Blob([a],{type:h.slice(5,h.indexOf(';'))})}
+
+async function boot(){
+  if(!window.claude?.use)return;
+  const view=/^#c-[a-z0-9]+$/.test(location.hash)?location.hash.slice(3):null;
+  if(view){document.body.classList.add('viewing');$('vstage').innerHTML='<section class="scr"><h2>بنجهّز الكبسولة...</h2></section>'}
+  const [db,assets,dl]=await Promise.all([claude.use('db'),claude.use('assets'),claude.use('downloads')]);
+  dlApi=dl;
+  if(view){
+    const fail=t=>$('vstage').innerHTML=`<section class="scr"><h2>${t}</h2></section>`;
+    if(!db){fail('لازم تعمل تسجيل دخول في claude.ai عشان تفتح الكبسولة');return}
+    const to=setTimeout(()=>fail('الكبسولة بتاخد وقت... افتح اللينك تاني'),10000);
+    try{const s=await db.doc('capsules/'+view).get();clearTimeout(to);
+      if(!s.exists){fail('مش لاقيين الكبسولة دي 💔');return}
+      const c={...s.data()};
+      c.months=(c.months||[]).map(m=>({msg:m.msg,src:m.id?'/_blob/'+m.id:''}));
+      c.song=c.songId?'/_blob/'+c.songId:'';
+      playCapsule(c,$('vstage'));
+    }catch{clearTimeout(to);fail('مش قادرين نفتح الكبسولة دلوقتي')}
+    return;
+  }
+  if(db&&assets){
+    const sv=$('save');sv.hidden=false;
+    sv.onclick=async()=>{
+      sv.disabled=true;const st=$('status');
+      try{
+        const c=capsule();
+        const withPic=months.filter(m=>m.src);let k=0;
+        for(const m of withPic){st.textContent=`بنرفع الصور ${++k}/${withPic.length}...`;if(!m.id)m.id=(await assets.upload(b64Blob(m.src))).id}
+        let songId='';
+        if(song.blob){st.textContent='بنرفع الأغنية...';
+          try{if(!song.id)song.id=(await assets.upload(song.blob)).id;songId=song.id;$('songmsg').textContent='الأغنية اترفعت ♪'}
+          catch(e){$('songmsg').textContent='الأغنية ماترفعتش ('+(e?.message||'نوع ملف مش مدعوم')+'). الكبسولة اتحفظت من غيرها، وهتلاقيها في الملف لو نزّلته.'}}
+        const id=Math.random().toString(36).slice(2,10);
+        const {song:_,months:__,...rest}=c;
+        await db.doc('capsules/'+id).set({...rest,songId,months:months.map(m=>({id:m.src?m.id:'',msg:m.msg})),created:Date.now()});
+        $('link').value=(ARTIFACT_URL||location.href.split('#')[0])+'#c-'+id;
+        $('outto').textContent=c.to;$('out').hidden=false;$('copy').textContent='نسخ';st.textContent='';
+      }catch(e){st.textContent='ماقدرناش نحفظ: '+(e?.message||'جرّب تاني')}
+      sv.disabled=false;
+    };
+  }
+}
+addEventListener('hashchange',()=>location.reload());
+drawMonths();preview();boot();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>setTimeout(()=>document.querySelectorAll('#mk input:not([type=file]),#mk textarea').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}),0));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;await new Promise(r=>setTimeout(r,10));if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
